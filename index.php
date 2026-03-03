@@ -9,6 +9,8 @@ use model\Annonce;
 use model\Categorie;
 use model\Annonceur;
 use model\Departement;
+use Twig\Environment;
+use Twig\Loader\FilesystemLoader;
 
 
 connection::createConn();
@@ -33,8 +35,8 @@ if (!isset($_SESSION['token'])) {
 
 //$app->add(new CsrfGuard());
 
-$loader = new Twig_Loader_Filesystem('template');
-$twig = new Twig_Environment($loader);
+$loader = new FilesystemLoader('template');
+$twig = new Environment($loader);
 
 $menu = array(
     array('href' => "./index.php",

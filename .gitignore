@@ -14,7 +14,7 @@ vendor/
 *~
 
 ### Database ###
-config/config.ini
 config/db.ini
 
 composer.lock
+/config/config.ini
