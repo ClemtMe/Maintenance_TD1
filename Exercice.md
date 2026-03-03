@@ -16,12 +16,12 @@ Idéalement, un fork du projet avec vos notes et les modifications que vous avez
 - [ ] Trouver le ou les langages utilisé
 - [ ] Trouver le ou les framework principaux utilisé
 - [ ] Trouvez le but général de l'application
-- [ ] Faire une première estimation de ce qu'il faut pour faire marcher l'application
+- [ ] Faire une première estimation de ce qu'il faut pour faire marcher l'application (prendre des notes)
 
 ## Deuxième étape - La prise en main
 - [ ] Faire marcher l'application
 - [ ] Créer un mode d'emploi pour faire marcher l'application (un docker-compose par exemple ?)
-- [ ] Trouver les dépendances non maintenu
+- [ ] Trouver les dépendances non maintenu (les trouver et les noter, pas les modifier !)
 
 ## Troisième étape - La maintenance
 - [ ] Mettre à jour les versions de langages et de framework
