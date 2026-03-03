@@ -24,8 +24,8 @@ Idéalement, un fork du projet avec vos notes et les modifications que vous avez
 - [X] Trouver les dépendances non maintenu (les trouver et les noter, pas les modifier !)
 
 ## Troisième étape - La maintenance
-- [ ] Notez dans une TODO list les améliorations que vous avez en tête
-- [ ] Pour chaque idée, essayer de noter sur 10 le temps de la modification, et l'impact de la modification (2 notes donc)
+- [X] Notez dans une TODO list les améliorations que vous avez en tête
+- [X] Pour chaque idée, essayer de noter sur 10 le temps de la modification, et l'impact de la modification (2 notes donc)
 
 ## Quatrième étape - Vous êtes si rapide ?
 - [ ] Mettre à jour les versions de langages et de framework
